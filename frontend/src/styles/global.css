@@ -1,0 +1,78 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+* {
+  @apply transition-all duration-300;
+}
+
+body {
+  @apply bg-cream dark:bg-dark-bg text-gray-900 dark:text-gray-50 font-sans;
+}
+
+/* Glassmorphism effect */
+.glass {
+  @apply bg-white/30 dark:bg-white/10 backdrop-blur-md border border-white/20 dark:border-white/10 rounded-lg;
+}
+
+.glass-sm {
+  @apply bg-white/40 dark:bg-white/5 backdrop-blur-sm border border-white/20 dark:border-white/5;
+}
+
+/* Smooth shadows */
+.shadow-soft {
+  @apply shadow-lg shadow-gray-200/30 dark:shadow-gray-900/50;
+}
+
+.shadow-subtle {
+  @apply shadow-md shadow-gray-100/20 dark:shadow-gray-900/30;
+}
+
+/* Animations */
+@keyframes shimmer {
+  0% { background-position: -1000px 0; }
+  100% { background-position: 1000px 0; }
+}
+
+.animate-shimmer {
+  animation: shimmer 2s infinite;
+  background: linear-gradient(90deg, #f3f3f3 25%, #e5e5e5 50%, #f3f3f3 75%);
+  background-size: 1000px 100%;
+  animation: shimmer 2s infinite;
+}
+
+.dark .animate-shimmer {
+  background: linear-gradient(90deg, #2a2a2a 25%, #1a1a1a 50%, #2a2a2a 75%);
+  background-size: 1000px 100%;
+}
+
+/* Product card hover */
+.product-card {
+  cursor:pointer;
+}
+
+.product-card:hover .product-image {
+  @apply scale-105;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 dark:bg-dark-secondary;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 dark:bg-gray-700 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400 dark:bg-gray-600;
+}
