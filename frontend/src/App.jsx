@@ -10,6 +10,9 @@ import CartPage from './pages/CartPage'
 import CheckoutPage from './pages/CheckoutPage'
 import OrderSuccessPage from './pages/OrderSuccessPage'
 import AdminPage from './pages/AdminPage'
+import AISearchResultsPage from './pages/AISearchResultsPage'
+import WishlistPage from './pages/WishlistPage'
+import TrendingPage from './pages/TrendingPage'
 import { CartProvider } from './context/CartContext'
 import { useTheme } from './hooks/useTheme'
 
@@ -44,6 +47,9 @@ function App() {
               <Route path="/checkout" element={<CheckoutPage showToast={showToast} />} />
               <Route path="/order-success/:orderId" element={<OrderSuccessPage />} />
               <Route path="/admin" element={<AdminPage showToast={showToast} />} />
+              <Route path="/ai-search-results" element={<AISearchResultsPage showToast={showToast} />} />
+              <Route path="/wishlist" element={<WishlistPage showToast={showToast} />} />
+              <Route path="/trending" element={<TrendingPage showToast={showToast} />} />
             </Routes>
           </main>
           <Footer />
